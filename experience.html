@@ -35,16 +35,52 @@
 
   <section id="experience" aria-labelledby="experience-h">
     <h1 class="page-title" id="experience-h">Experience</h1>
+
     <div class="job">
       <p class="job-head"><span><b>Data Scientist</b>, Dossier</span> <span class="when">Jul 2023 – now</span></p>
-      <p class="section-note">DTC fragrance brand also sold on Amazon, TikTok Shop and at Walmart, Target and CVS. Highlights from 2026:</p>
+      <p class="section-note">DTC fragrance brand also sold on Amazon, TikTok Shop and at Walmart, Target and CVS.</p>
+      <p>In three years I went from building customer data pipelines, to building the KPI system the company reports from, to forecasting and planning. I wrote 524 of the data team's 978 merged pull requests, more than half.</p>
+
+      <h2>Key results</h2>
       <ul class="wins">
-        <li><b>2027 revenue plan.</b> Built the forecasts behind it: DTC, four international regions, Amazon and TikTok Shop. Cohort repurchase models, event models and scenarios, all backtested. The weekly returning-revenue model runs at ~4.7% monthly MAPE.</li>
-        <li><b>Experiments that changed decisions.</b> An A/B test that lifted repurchase rate 28%, and a difference-in-differences study of an $839K in-store program across 2,028 Walmart doors ($1.35M incremental revenue).</li>
-        <li><b>KPI pipeline and metric definitions.</b> Built and maintain key parts of the PySpark/Databricks pipelines behind the company's Power BI reports. Fixed how discounts, loyalty points and bundles count toward revenue, so Data and Finance finally report the same number.</li>
+        <li><b>A/B test on repurchase.</b> A randomized test of a product change lifted repurchase rate 28% and revenue per customer 35% (99% significance).</li>
+        <li><b>Walmart in-store program.</b> A difference-in-differences study of an $839K tester program across 2,028 doors found $1.35M in incremental revenue and +14% ROI.</li>
+        <li><b>Customer segments.</b> K-Means on 1.83M customers showed that 11% of customers drove 38% of revenue, and found a retention leak in that group.</li>
+        <li><b>Revenue forecast.</b> The weekly returning-revenue model runs at ~4.7% monthly MAPE, 8.6 points better than the naive baseline.</li>
+      </ul>
+
+      <h2>2026 · Forecasting and planning</h2>
+      <ul class="wins">
+        <li><b>2027 revenue plan.</b> Built the forecasts behind it: DTC, four international regions, Amazon and TikTok Shop, and all seven business units. Cohort repurchase models, event models and scenarios, all backtested.</li>
         <li><b>Black Friday war room.</b> An hourly revenue, ad spend and margin report against Finance's daily targets that leadership watched live all week.</li>
-        <li><b>Monitoring before someone asks.</b> Automated Data–Finance reconciliation, order mismatch checks and Slack alerts, so problems show up as alerts and not as questions from Finance.</li>
-        <li><b>Data products for other teams.</b> Customer segments pushed to Klaviyo, daily product rankings for the website, and liability forecasts for Finance.</li>
+        <li><b>Monitoring before someone asks.</b> Automated Data–Finance reconciliation, order mismatch checks and Slack alerts for missing costs, so problems show up as alerts and not as questions from Finance.</li>
+        <li><b>Data products for other teams.</b> Customer segments pushed to Klaviyo, daily product rankings for the website, and marketing spend pulled from APIs instead of a manual sheet.</li>
+        <li><b>Cleaner foundations.</b> A clean transaction table, a new product and bundle mapping, Amazon KPI tables, and fixes to how TikTok discounts and loyalty points count toward revenue.</li>
+      </ul>
+
+      <h2>2025 · Building the KPI system</h2>
+      <ul class="wins">
+        <li><b>KPI report by channel and region.</b> Took the US KPI report through two major versions and split every metric by sales channel. Built KPI tables for Mexico and other regions.</li>
+        <li><b>Order tables.</b> Built the order-product and marketing order tables, the core inputs to the KPIs.</li>
+        <li><b>Accurate costs and revenue.</b> Added real fulfillment, influencer and free sample costs. Unpacked bundles, buy-more-save-more offers and shipping protection so units and revenue count correctly.</li>
+        <li><b>Store credit and loyalty accounting.</b> Rebuilt customer liability and forfeiture, and automated a store credit aging table for Finance.</li>
+        <li><b>Ops and customer work.</b> RFM customer segmentation, an inventory distribution table by country, and reconciliation for Ops.</li>
+      </ul>
+
+      <h2>2023–2024 · Customer data and first KPIs</h2>
+      <ul class="wins">
+        <li><b>Customer data pipelines.</b> Built the pipeline that moves Klaviyo email and SMS events into BigQuery, my longest-running workstream.</li>
+        <li><b>Loyalty points logic.</b> Built and refined how loyalty points are earned, spent, recharged and forfeited, plus refunds and disputes.</li>
+        <li><b>First KPI automation.</b> Automated the weekly and daily KPI report through six versions, adding new vs. returning customers, TikTok contribution margin, SKU mix and unit costs.</li>
+        <li><b>Finance foundations.</b> Store credit calculation, Shopify payouts data, and reconciliation fixes with Finance.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <p class="job-head"><span><b>Data Analyst Intern</b>, Enterprise Community Partners</span> <span class="when">Jun – Nov 2022</span></p>
+      <ul class="wins">
+        <li><b>Expense forecasting.</b> Time-series models for maintenance expense across 50+ properties, 10% more accurate, for a $2M affordable-housing portfolio.</li>
+        <li><b>Automation.</b> Automated cash-flow tracking for 30+ assets in Python.</li>
       </ul>
     </div>
   </section>
