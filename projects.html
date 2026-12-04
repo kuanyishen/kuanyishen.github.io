@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Sky (Kuanyi) Shen</title>
+<meta name="description" content="Five end-to-end data science projects by Sky (Kuanyi) Shen: RAG evaluation, customer value, forecasting, experimentation and AI brand visibility.">
+<meta property="og:title" content="Projects · Sky (Kuanyi) Shen">
+<meta property="og:description" content="Forecasting, experimentation and production data pipelines. Five end-to-end projects with honest evaluation.">
+<meta property="og:image" content="https://kuanyishen.github.io/img/sky.jpg">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Apply saved theme before paint to avoid a flash
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="./">sky<span>.shen</span></a>
+    <nav aria-label="Main">
+      <a href="experience.html">Experience</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="about.html">About</a>
+      <a href="resume.pdf">Resume</a>
+      <a href="https://github.com/kuanyishen">GitHub</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <section id="projects" aria-labelledby="projects-h">
+    <h1 class="page-title" id="projects-h">Projects</h1>
+    <p class="section-note">Each one is written up the way I'd present it to a team: the question, the data, the method, the result, and what I'd still worry about.</p>
+
+    <ul class="posts">
+      <li>
+        <a class="title" href="https://kuanyishen.github.io/sec-10k-rag-eval/">Question answering over 10-K filings</a>
+        <p class="q">Can you trust an AI assistant's answers about a company's annual report, and how would you know?</p>
+        <p class="r">93.5% of numeric and 97.5% of text answers correct; all 30 unanswerable questions declined. Retrieval choices mattered more than the model, and the LLM judge was tested before its scores were used.</p>
+        <p class="meta"><span class="tags"><span>#rag</span><span>#llm-eval</span><span>#claude</span><span>#bm25</span></span><a href="https://github.com/kuanyishen/sec-10k-rag-eval">code →</a></p>
+      </li>
+      <li>
+        <a class="title" href="https://kuanyishen.github.io/olist-customer-value/">Olist customer value</a>
+        <p class="q">Which first-time customers will buy again, and is a machine-learning model worth it?</p>
+        <p class="r">The top 10% of scores hold 2.1x the repeat buyers of a random 10%. XGBoost did not beat a four-variable logistic regression, and the write-up says so.</p>
+        <p class="meta"><span class="tags"><span>#churn</span><span>#xgboost</span><span>#shap</span><span>#dbt</span><span>#fastapi</span></span><a href="https://github.com/kuanyishen/olist-customer-value">code →</a></p>
+      </li>
+      <li>
+        <a class="title" href="https://kuanyishen.github.io/nyc-ridership-forecasting/">NYC ridership forecasting</a>
+        <p class="q">Can we forecast transit ridership two weeks out, and know when to stop trusting the forecast?</p>
+        <p class="r">A weekly-retrained Prophet + XGBoost ensemble with calibrated intervals and a drift monitor. Weather data shows the winter snowstorms behind its alarms.</p>
+        <p class="meta"><span class="tags"><span>#forecasting</span><span>#mlops</span><span>#prophet</span><span>#mlflow</span></span><a href="https://github.com/kuanyishen/nyc-ridership-forecasting">code →</a></p>
+      </li>
+      <li>
+        <a class="title" href="https://kuanyishen.github.io/ai-brand-visibility-tracker/">AI brand visibility tracker</a>
+        <p class="q">How often do AI assistants mention Aritzia when shoppers ask for recommendations?</p>
+        <p class="r">Repeatable tracking across Claude and Gemini, with run-to-run stability measured before any brand comparison.</p>
+        <p class="meta"><span class="tags"><span>#llm-measurement</span><span>#claude-api</span><span>#gemini-api</span></span><a href="https://github.com/kuanyishen/ai-brand-visibility-tracker">code →</a></p>
+      </li>
+      <li>
+        <a class="title" href="https://kuanyishen.github.io/experimentation-toolkit/">Experimentation toolkit</a>
+        <p class="q">How big a test do we need, and who actually responds to a promotion?</p>
+        <p class="r">A power and sample-size calculator, CUPED variance reduction and uplift models, worked through on the Hillstrom and Criteo datasets.</p>
+        <p class="meta"><span class="tags"><span>#ab-testing</span><span>#cuped</span><span>#uplift</span><span>#causal-inference</span></span><a href="https://github.com/kuanyishen/experimentation-toolkit">code →</a></p>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="wrap site-footer">
+  <span>© 2026 Sky (Kuanyi) Shen</span>
+  <span><a href="mailto:ks3957@columbia.edu">Email</a> · <a href="https://www.linkedin.com/in/sky-s-170a75179/">LinkedIn</a> · <a href="https://github.com/kuanyishen">GitHub</a></span>
+</footer>
+
+<script src="theme.js"></script>
+</body>
+</html>

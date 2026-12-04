@@ -12,18 +12,21 @@
 <script>
   // Apply saved theme before paint to avoid a flash
   try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  // Old one-page links (#experience, #projects, #about) now have their own pages
+  var old = { "#experience": "experience.html", "#projects": "projects.html", "#about": "about.html" }[location.hash];
+  if (old) location.replace(old);
 </script>
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="./">sky<span>.shen</span></a>
     <nav aria-label="Main">
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
       <a href="resume.pdf">Resume</a>
       <a href="https://github.com/kuanyishen">GitHub</a>
       <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
@@ -31,7 +34,7 @@
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
   <section class="hero">
     <img class="photo" src="img/sky.jpg" alt="Portrait of Sky (Kuanyi) Shen" width="88" height="88">
@@ -48,77 +51,13 @@
     </div>
   </section>
 
-  <section id="experience" aria-labelledby="experience-h">
-    <h2 id="experience-h">Experience</h2>
-    <div class="job">
-      <p class="job-head"><span><b>Data Scientist</b>, Dossier</span> <span class="when">Jul 2023 – now</span></p>
-      <p class="section-note">DTC fragrance brand also sold on Amazon, TikTok Shop and at Walmart, Target and CVS. Highlights from 2026:</p>
-      <ul class="wins">
-        <li><b>2027 revenue plan.</b> Built the forecasts behind it: DTC, four international regions, Amazon and TikTok Shop. Cohort repurchase models, event models and scenarios, all backtested. The weekly returning-revenue model runs at ~4.7% monthly MAPE.</li>
-        <li><b>Experiments that changed decisions.</b> An A/B test that lifted repurchase rate 28%, and a difference-in-differences study of an $839K in-store program across 2,028 Walmart doors ($1.35M incremental revenue).</li>
-        <li><b>KPI pipeline and metric definitions.</b> Built and maintain key parts of the PySpark/Databricks pipelines behind the company's Power BI reports. Fixed how discounts, loyalty points and bundles count toward revenue, so Data and Finance finally report the same number.</li>
-        <li><b>Black Friday war room.</b> An hourly revenue, ad spend and margin report against Finance's daily targets that leadership watched live all week.</li>
-        <li><b>Monitoring before someone asks.</b> Automated Data–Finance reconciliation, order mismatch checks and Slack alerts, so problems show up as alerts and not as questions from Finance.</li>
-        <li><b>Data products for other teams.</b> Customer segments pushed to Klaviyo, daily product rankings for the website, and liability forecasts for Finance.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="projects" aria-labelledby="projects-h">
-    <h2 id="projects-h">Projects</h2>
-    <p class="section-note">Each one is written up the way I'd present it to a team: the question, the data, the method, the result, and what I'd still worry about.</p>
-
-    <ul class="posts">
-      <li>
-        <a class="title" href="https://kuanyishen.github.io/sec-10k-rag-eval/">Question answering over 10-K filings</a>
-        <p class="q">Can you trust an AI assistant's answers about a company's annual report, and how would you know?</p>
-        <p class="r">93.5% of numeric and 97.5% of text answers correct; all 30 unanswerable questions declined. Retrieval choices mattered more than the model, and the LLM judge was tested before its scores were used.</p>
-        <p class="meta"><span class="tags"><span>#rag</span><span>#llm-eval</span><span>#claude</span><span>#bm25</span></span><a href="https://github.com/kuanyishen/sec-10k-rag-eval">code →</a></p>
-      </li>
-      <li>
-        <a class="title" href="https://kuanyishen.github.io/olist-customer-value/">Olist customer value</a>
-        <p class="q">Which first-time customers will buy again, and is a machine-learning model worth it?</p>
-        <p class="r">The top 10% of scores hold 2.1x the repeat buyers of a random 10%. XGBoost did not beat a four-variable logistic regression, and the write-up says so.</p>
-        <p class="meta"><span class="tags"><span>#churn</span><span>#xgboost</span><span>#shap</span><span>#dbt</span><span>#fastapi</span></span><a href="https://github.com/kuanyishen/olist-customer-value">code →</a></p>
-      </li>
-      <li>
-        <a class="title" href="https://kuanyishen.github.io/nyc-ridership-forecasting/">NYC ridership forecasting</a>
-        <p class="q">Can we forecast transit ridership two weeks out, and know when to stop trusting the forecast?</p>
-        <p class="r">A weekly-retrained Prophet + XGBoost ensemble with calibrated intervals and a drift monitor. Weather data shows the winter snowstorms behind its alarms.</p>
-        <p class="meta"><span class="tags"><span>#forecasting</span><span>#mlops</span><span>#prophet</span><span>#mlflow</span></span><a href="https://github.com/kuanyishen/nyc-ridership-forecasting">code →</a></p>
-      </li>
-      <li>
-        <a class="title" href="https://kuanyishen.github.io/ai-brand-visibility-tracker/">AI brand visibility tracker</a>
-        <p class="q">How often do AI assistants mention Aritzia when shoppers ask for recommendations?</p>
-        <p class="r">Repeatable tracking across Claude and Gemini, with run-to-run stability measured before any brand comparison.</p>
-        <p class="meta"><span class="tags"><span>#llm-measurement</span><span>#claude-api</span><span>#gemini-api</span></span><a href="https://github.com/kuanyishen/ai-brand-visibility-tracker">code →</a></p>
-      </li>
-      <li>
-        <a class="title" href="https://kuanyishen.github.io/experimentation-toolkit/">Experimentation toolkit</a>
-        <p class="q">How big a test do we need, and who actually responds to a promotion?</p>
-        <p class="r">A power and sample-size calculator, CUPED variance reduction and uplift models, worked through on the Hillstrom and Criteo datasets.</p>
-        <p class="meta"><span class="tags"><span>#ab-testing</span><span>#cuped</span><span>#uplift</span><span>#causal-inference</span></span><a href="https://github.com/kuanyishen/experimentation-toolkit">code →</a></p>
-      </li>
+  <section aria-label="Explore">
+    <ul class="cards">
+      <li><a href="experience.html"><span class="card-k">Experience</span><span class="card-t">Data Scientist at Dossier</span><span class="card-d">Revenue forecasting for the 2027 plan, A/B tests and causal studies, and the KPI pipelines behind company reporting.</span></a></li>
+      <li><a href="projects.html"><span class="card-k">Projects</span><span class="card-t">Five end-to-end projects</span><span class="card-d">RAG evaluation, customer value, forecasting, experimentation and AI brand visibility. Each with code and an honest write-up.</span></a></li>
+      <li><a href="about.html"><span class="card-k">About</span><span class="card-t">Background and skills</span><span class="card-d">Columbia M.P.A. in Finance &amp; Data Analytics. Forecasting, experimentation, data engineering and LLMs.</span></a></li>
     </ul>
   </section>
-
-  <section id="about" aria-labelledby="about-h">
-    <h2 id="about-h">About</h2>
-    <p>I have three and a half years as a data scientist at Dossier, after an M.P.A. in Finance &amp; Data Analytics at Columbia. My work covers forecasting, experimentation and the data engineering that makes both trustworthy. In 2026 I shipped 148 pull requests to our pipeline, about half of the team's commits. On the side I build and evaluate LLM tools.</p>
-    <p>What I care about most is the "how would we know?" part: honest baselines, confidence intervals, and saying so plainly when the fancy model doesn't win.</p>
-
-    <dl class="skills">
-      <dt>Forecasting</dt><dd>Cohort and time-series models · backtesting · scenario planning · XGBoost · Prophet</dd>
-      <dt>Experimentation</dt><dd>A/B testing · difference-in-differences · CUPED · uplift modelling · power analysis</dd>
-      <dt>Data</dt><dd>PySpark · Databricks · SQL (BigQuery) · data quality monitoring · Power BI</dd>
-      <dt>Modelling</dt><dd>Segmentation · XGBoost · SHAP · logistic regression</dd>
-      <dt>LLMs</dt><dd>RAG · LLM evaluation · agents</dd>
-      <dt>Engineering</dt><dd>Python · SQL · dbt · FastAPI · Docker · GitHub Actions</dd>
-    </dl>
-  </section>
-
-  <!-- Writing section: add short posts here later, e.g.
-  <section id="writing"><h2>Writing</h2><ul class="posts"><li><span class="date">2026-12-01</span> <a class="title" href="...">Post title</a></li></ul></section> -->
 
 </main>
 
@@ -127,14 +66,6 @@
   <span><a href="mailto:ks3957@columbia.edu">Email</a> · <a href="https://www.linkedin.com/in/sky-s-170a75179/">LinkedIn</a> · <a href="https://github.com/kuanyishen">GitHub</a></span>
 </footer>
 
-<script>
-  document.querySelector(".theme-toggle").addEventListener("click", function () {
-    var root = document.documentElement;
-    var dark = root.dataset.theme ? root.dataset.theme === "dark"
-      : window.matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
-  });
-</script>
+<script src="theme.js"></script>
 </body>
 </html>
