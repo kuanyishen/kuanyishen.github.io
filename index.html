@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sky (Kuanyi) Shen · Data Scientist</title>
-<meta name="description" content="Sky (Kuanyi) Shen, data scientist in New York: A/B testing, prediction models, conversion-rate optimization and LLM agents. Five end-to-end portfolio projects.">
+<meta name="description" content="Sky (Kuanyi) Shen, data scientist in New York: revenue forecasting, experimentation and production data pipelines at Dossier, plus five end-to-end portfolio projects.">
 <meta property="og:title" content="Sky (Kuanyi) Shen · Data Scientist">
-<meta property="og:description" content="A/B testing, prediction, CRO and LLM agents. Five end-to-end projects with honest evaluation.">
+<meta property="og:description" content="Forecasting, experimentation and production data pipelines. Five end-to-end projects with honest evaluation.">
 <meta property="og:image" content="https://kuanyishen.github.io/img/sky.jpg">
 <link rel="stylesheet" href="style.css">
 <script>
@@ -21,8 +21,10 @@
   <div class="wrap nav">
     <a class="brand" href="./">sky<span>.shen</span></a>
     <nav aria-label="Main">
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
+      <a href="resume.pdf">Resume</a>
       <a href="https://github.com/kuanyishen">GitHub</a>
       <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button>
     </nav>
@@ -35,14 +37,30 @@
     <img class="photo" src="img/sky.jpg" alt="Portrait of Sky (Kuanyi) Shen" width="88" height="88">
     <div>
       <h1>Hi, I'm Sky (Kuanyi) Shen.</h1>
-      <p>I'm a data scientist in New York with four years in <b>A/B testing</b>, <b>prediction models</b>, <b>conversion-rate optimization</b> and <b>LLM agents</b>. I turn business questions into decisions you can trust, and I care more about whether the answer is right than whether the model is fancy.</p>
+      <p>I'm a data scientist in New York. At Dossier, a fast-growing fragrance brand, I build the <b>revenue forecasts</b> behind the company's plan, run <b>A/B tests and causal analyses</b>, and own the <b>production data pipeline</b> that Finance and leadership report from. I care more about whether the number is right than whether the model is fancy.</p>
       <p class="hero-links">
         <a href="https://www.linkedin.com/in/sky-s-170a75179/">LinkedIn</a> ·
         <a href="https://github.com/kuanyishen">GitHub</a> ·
-        <a href="mailto:ks3957@columbia.edu">Email</a>
-        <!-- · <a href="resume.pdf">Resume</a>  (add once resume.pdf is in the repo) -->
+        <a href="mailto:ks3957@columbia.edu">Email</a> ·
+        <a href="resume.pdf">Resume</a>
       </p>
       <p class="status"><span class="dot" aria-hidden="true"></span>Open to data scientist roles · NYC or remote</p>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="experience-h">
+    <h2 id="experience-h">Experience</h2>
+    <div class="job">
+      <p class="job-head"><span><b>Data Scientist</b>, Dossier</span> <span class="when">Jul 2023 – now</span></p>
+      <p class="section-note">DTC fragrance brand also sold on Amazon, TikTok Shop and at Walmart, Target and CVS. Highlights from 2026:</p>
+      <ul class="wins">
+        <li><b>2027 revenue plan.</b> Built the forecasts behind it: DTC, four international regions, Amazon and TikTok Shop. Cohort repurchase models, event models and scenarios, all backtested. The weekly returning-revenue model runs at ~4.7% monthly MAPE.</li>
+        <li><b>Experiments that changed decisions.</b> An A/B test that lifted repurchase rate 28%, and a difference-in-differences study of an $839K in-store program across 2,028 Walmart doors ($1.35M incremental revenue).</li>
+        <li><b>KPI pipeline and metric definitions.</b> Own the PySpark/Databricks pipeline behind the company's Power BI reports. Fixed how discounts, loyalty points and bundles count toward revenue, so Data and Finance finally report the same number.</li>
+        <li><b>Black Friday war room.</b> An hourly revenue, ad spend and margin report against Finance's daily targets that leadership watched live all week.</li>
+        <li><b>Monitoring before someone asks.</b> Automated Data–Finance reconciliation, order mismatch checks and Slack alerts, so problems show up as alerts and not as questions from Finance.</li>
+        <li><b>Data products for other teams.</b> Customer segments pushed to Klaviyo, daily product rankings for the website, and liability forecasts for Finance.</li>
+      </ul>
     </div>
   </section>
 
@@ -86,12 +104,14 @@
 
   <section id="about" aria-labelledby="about-h">
     <h2 id="about-h">About</h2>
-    <p>I'm a data scientist with four years of experience across experimentation, prediction and growth. I've designed and analysed A/B tests, built forecasting and churn models, run conversion-rate optimization programs, and more recently built and evaluated LLM agents.</p>
+    <p>I have three and a half years as a data scientist at Dossier, after an M.P.A. in Finance &amp; Data Analytics at Columbia. My work covers forecasting, experimentation and the data engineering that makes both trustworthy. In 2026 I shipped 148 pull requests to our pipeline, about half of the team's commits. On the side I build and evaluate LLM tools.</p>
     <p>What I care about most is the "how would we know?" part: honest baselines, confidence intervals, and saying so plainly when the fancy model doesn't win.</p>
 
     <dl class="skills">
-      <dt>Experimentation</dt><dd>A/B testing · CUPED · uplift modelling · power analysis</dd>
-      <dt>Modelling</dt><dd>Forecasting · XGBoost · SHAP · logistic regression</dd>
+      <dt>Forecasting</dt><dd>Cohort and time-series models · backtesting · scenario planning · XGBoost · Prophet</dd>
+      <dt>Experimentation</dt><dd>A/B testing · difference-in-differences · CUPED · uplift modelling · power analysis</dd>
+      <dt>Data</dt><dd>PySpark · Databricks · SQL (BigQuery) · data quality monitoring · Power BI</dd>
+      <dt>Modelling</dt><dd>Segmentation · XGBoost · SHAP · logistic regression</dd>
       <dt>LLMs</dt><dd>RAG · LLM evaluation · agents</dd>
       <dt>Engineering</dt><dd>Python · SQL · dbt · FastAPI · Docker · GitHub Actions</dd>
     </dl>
