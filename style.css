@@ -111,4 +111,4 @@ nav a[aria-current="page"] { color: var(--ink); }
 .card-d { display: block; font-size: 15.5px; }
 .job { margin-bottom: 28px; }
 .job > p { margin: 0 0 12px; }
-.job h2 { margin: 26px 0 6px; font: 600 13.5px var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+.job h2, .sub-h { margin: 26px 0 6px; font: 600 13.5px var(--mono); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
