@@ -36,7 +36,7 @@ b { color: var(--ink); font-weight: 600; }
 
 /* header */
 .site-header { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 5; }
-.nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
+.nav { display: flex; align-items: center; justify-content: flex-end; gap: 12px; height: 60px; }
 .brand { font: 600 18px var(--mono); color: var(--ink); letter-spacing: -0.02em; }
 .brand span { color: var(--muted); }
 .brand:hover { text-decoration: none; color: var(--ink); }
